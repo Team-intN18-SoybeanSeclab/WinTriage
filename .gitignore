@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+
+# 验收/运行产物
+report.html
+report.json
+baseline.json
+b.json
+
+# 内部设计文档（不对外发布）
+DESIGN.md
